@@ -1,0 +1,40 @@
+2026-01-20 12:48:32,347 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-01-20 12:49:21,368 [Worker-3: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.telecom:mobileplan:0.0.1-SNAPSHOT @ D:\Mobile_Plan\mobileplan-backend\pom.xml.
+2026-01-20 12:49:27,442 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /mobileplan-backend/src/main/java
+2026-01-20 12:49:27,447 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /mobileplan-backend/src/main/resources
+2026-01-20 12:49:27,457 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /mobileplan-backend/src/main/resources
+2026-01-20 12:49:27,467 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /mobileplan-backend/src/test/java
+2026-01-20 12:49:27,469 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /mobileplan-backend/src/test/resources
+2026-01-20 12:49:32,387 [Worker-3: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 16 sec
+2026-01-20 12:49:32,750 [Worker-21: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2026-01-20 12:49:36,859 [Worker-21: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.telecom:mobileplan:0.0.1-SNAPSHOT @ D:\Mobile_Plan\mobileplan-backend\pom.xml.
+2026-01-20 12:49:42,821 [Worker-21: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /mobileplan-backend/src/main/java
+2026-01-20 12:49:42,823 [Worker-21: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /mobileplan-backend/src/main/resources
+2026-01-20 12:49:42,825 [Worker-21: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /mobileplan-backend/src/main/resources
+2026-01-20 12:49:42,828 [Worker-21: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /mobileplan-backend/src/test/java
+2026-01-20 12:49:42,830 [Worker-21: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /mobileplan-backend/src/test/resources
+2026-01-20 12:49:46,027 [Worker-21: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 1.00 sec, refresh facades takes 7.00 sec, update config takes 2.00 sec 
+2026-01-20 12:49:49,894 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-01-20 12:49:50,018 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-20 12:49:50,036 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Mobile_Plan\mobileplan-backend\src\test\resources
+2026-01-20 12:50:52,307 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-01-20 12:50:52,320 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-20 12:50:52,327 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Mobile_Plan\mobileplan-backend\src\test\resources
+2026-01-20 12:59:52,049 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-01-20 13:00:21,739 [Worker-14: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.telecom:mobileplan:0.0.1-SNAPSHOT @ D:\Mobile_Plan\mobileplan-backend\pom.xml.
+2026-01-20 13:00:28,301 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-01-20 13:00:28,375 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-20 13:00:28,389 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Mobile_Plan\mobileplan-backend\src\test\resources
+2026-01-20 13:00:30,623 [Worker-18: Importing Maven projects] ERROR o.e.m.c.i.p.ProjectConfigurationManager - Project mobileplan-backend already exists
+2026-01-20 13:00:30,638 [Worker-18: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 0 sec
+2026-01-20 13:00:33,590 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-01-20 13:00:33,601 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-20 13:00:33,609 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Mobile_Plan\mobileplan-backend\src\test\resources
+2026-01-20 13:02:19,912 [Worker-11: Importing Maven projects] ERROR o.e.m.c.i.p.ProjectConfigurationManager - Project mobileplan-backend already exists
+2026-01-20 13:02:19,927 [Worker-11: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 0 sec
+2026-01-20 13:03:37,801 [Worker-20: Importing Maven projects] ERROR o.e.m.c.i.p.ProjectConfigurationManager - Project mobileplan-backend already exists
+2026-01-20 13:03:37,804 [Worker-20: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 0 sec
+2026-01-20 13:06:30,717 [Worker-9: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-01-20 13:17:23,340 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-01-20 13:17:23,462 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-20 13:17:23,484 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Mobile_Plan\mobileplan-backend\src\test\resources
